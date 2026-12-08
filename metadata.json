@@ -1,0 +1,6 @@
+{
+  "name": "ORVEX Tools",
+  "description": "Production-grade browser-native utility suite by ORVEX Group featuring eleven private client-side tools for text, math, media, QR codes, and precision timing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
